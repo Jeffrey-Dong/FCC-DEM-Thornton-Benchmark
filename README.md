@@ -1,8 +1,18 @@
-# FCC 864-sphere benchmark — model files
+# FCC 864-sphere benchmark — models and results
 
-Ready-to-run models for the ON-DEM benchmark *"Failure of Face-Centred Cubic
-(FCC) assemblies of equal spheres"* at **864 spheres**, in Ansys Rocky and
-LIGGGHTS. Solver results are not included — running the models regenerates them.
+Ready-to-run models and the resulting stress–strain data for the ON-DEM
+benchmark *"Failure of Face-Centred Cubic (FCC) assemblies of equal spheres"* at
+**864 spheres**, in Ansys Rocky and LIGGGHTS.
+
+| folder | contents |
+|---|---|
+| `rocky/` | six Rocky projects — one consolidation, five triaxial |
+| `liggghts/` | six LIGGGHTS input decks plus data file and wall meshes |
+| `results/` | stress, strain and coordination number per friction value, both codes |
+
+Raw solver output (particle and contact dumps, ~350 MB per triaxial run) is not
+included — running the models regenerates it. `results/` holds the extracted
+time series, which is what the benchmark asks for.
 
 ## Rocky (24.2 / 2024 R2)
 

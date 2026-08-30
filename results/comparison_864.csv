@@ -1,0 +1,8 @@
+# peak stress ratio, defined as sigma_zz / (0.5*(sigma_xx+sigma_yy)),
+# computed directly from the File1_*_Zinterior.csv files in this package
+friction,thornton_1979,rocky_864,rocky_err_pct,liggghts_864,liggghts_err_pct,yade_reference_256
+0.10,2.444444,2.443479,-0.0395,2.443124,-0.0540,2.444229
+0.20,3.000000,2.998767,-0.0411,2.998367,-0.0544,2.999634
+0.30,3.714286,3.712590,-0.0457,3.712190,-0.0564,3.713671
+0.40,4.666667,4.664167,-0.0536,4.663755,-0.0624,4.665454
+0.50,6.000000,5.996000,-0.0667,5.995570,-0.0738,5.997213
