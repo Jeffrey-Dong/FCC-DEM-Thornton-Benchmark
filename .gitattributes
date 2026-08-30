@@ -1,0 +1,16 @@
+# Default: normalise to LF in the repo. LIGGGHTS input decks are read on Linux,
+# where CRLF can break parsing.
+* text=auto eol=lf
+
+# Rocky project files and their geometry sidecars are binary. Note that
+# fcc_inlet_01.csv inside .rocky.files is HDF5 despite the extension -- treating
+# it as text would silently corrupt it.
+*.rocky              binary
+*.rcy                binary
+*.restart            binary
+rocky/**/*.csv       binary
+
+# Mesh and data files: plain text, keep LF.
+*.stl                text eol=lf
+*.lmp                text eol=lf
+in.*                 text eol=lf
