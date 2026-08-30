@@ -1,0 +1,131 @@
+{
+  "n_particles": 864,
+  "cells": 6,
+  "radius_m": 0.001,
+  "diameter_m": 0.002,
+  "lattice_constant_m": 0.0028284271247461905,
+  "gap_ratio": 1e-06,
+  "box_periodic_m": [
+    0.01697057971903989,
+    0.01697057971903989,
+    0.01697057971903989
+  ],
+  "periodic_min_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "periodic_max_m": [
+    0.01697057971903989,
+    0.01697057971903989,
+    0.01697057971903989
+  ],
+  "walls_min_m": [
+    -0.001,
+    -0.001,
+    -0.001
+  ],
+  "walls_max_m": [
+    0.01655636474245323,
+    0.01655636474245323,
+    0.01655636474245323
+  ],
+  "box_walls_m": [
+    0.017556364742453232,
+    0.017556364742453232,
+    0.017556364742453232
+  ],
+  "solid_fraction_periodic": 0.7404782682560347,
+  "density_kgm3": 1000.0,
+  "box_min_m": [
+    -0.007144727659858631,
+    -0.007144727659858631,
+    -0.007144727659858631
+  ],
+  "box_max_m": [
+    0.022701092402311863,
+    0.022701092402311863,
+    0.022701092402311863
+  ],
+  "box_pad_frac": 0.35,
+  "walls": {
+    "wall_xmin": {
+      "path": "runs/p864/walls/wall_xmin.stl",
+      "axis": 0,
+      "face": "min",
+      "inward_normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "plane_coord_m": -0.001,
+      "area_m2": 0.00030822594297005493,
+      "role": "lateral"
+    },
+    "wall_xmax": {
+      "path": "runs/p864/walls/wall_xmax.stl",
+      "axis": 0,
+      "face": "max",
+      "inward_normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "plane_coord_m": 0.01655636474245323,
+      "area_m2": 0.00030822594297005493,
+      "role": "lateral"
+    },
+    "wall_ymin": {
+      "path": "runs/p864/walls/wall_ymin.stl",
+      "axis": 1,
+      "face": "min",
+      "inward_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "plane_coord_m": -0.001,
+      "area_m2": 0.00030822594297005493,
+      "role": "lateral"
+    },
+    "wall_ymax": {
+      "path": "runs/p864/walls/wall_ymax.stl",
+      "axis": 1,
+      "face": "max",
+      "inward_normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "plane_coord_m": 0.01655636474245323,
+      "area_m2": 0.00030822594297005493,
+      "role": "lateral"
+    },
+    "wall_zmin": {
+      "path": "runs/p864/walls/wall_zmin.stl",
+      "axis": 2,
+      "face": "min",
+      "inward_normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "plane_coord_m": -0.001,
+      "area_m2": 0.00030822594297005493,
+      "role": "axial"
+    },
+    "wall_zmax": {
+      "path": "runs/p864/walls/wall_zmax.stl",
+      "axis": 2,
+      "face": "max",
+      "inward_normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "plane_coord_m": 0.01655636474245323,
+      "area_m2": 0.00030822594297005493,
+      "role": "axial"
+    }
+  }
+}

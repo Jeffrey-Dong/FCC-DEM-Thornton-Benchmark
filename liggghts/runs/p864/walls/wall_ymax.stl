@@ -1,0 +1,16 @@
+solid wall_ymax
+  facet normal 0.000000 -1.000000 0.000000
+    outer loop
+      vertex -0.005389091 0.016556365 -0.005389091
+      vertex 0.020945456 0.016556365 -0.005389091
+      vertex 0.020945456 0.016556365 0.020945456
+    endloop
+  endfacet
+  facet normal 0.000000 -1.000000 0.000000
+    outer loop
+      vertex -0.005389091 0.016556365 -0.005389091
+      vertex 0.020945456 0.016556365 0.020945456
+      vertex -0.005389091 0.016556365 0.020945456
+    endloop
+  endfacet
+endsolid wall_ymax

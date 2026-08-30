@@ -1,0 +1,16 @@
+solid wall_zmax
+  facet normal 0.000000 0.000000 -1.000000
+    outer loop
+      vertex -0.005388319 0.020944684 0.016555850
+      vertex 0.020944684 0.020944684 0.016555850
+      vertex 0.020944684 -0.005388319 0.016555850
+    endloop
+  endfacet
+  facet normal 0.000000 0.000000 -1.000000
+    outer loop
+      vertex -0.005388319 0.020944684 0.016555850
+      vertex 0.020944684 -0.005388319 0.016555850
+      vertex -0.005388319 -0.005388319 0.016555850
+    endloop
+  endfacet
+endsolid wall_zmax
